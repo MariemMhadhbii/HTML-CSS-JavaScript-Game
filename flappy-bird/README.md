@@ -1,0 +1,1 @@
+![Aperçu du jeu Flappy Bird montrant l'oiseau entre deux tuyaux.](assets/flappy_bird.png)

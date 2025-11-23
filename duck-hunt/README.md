@@ -1,0 +1,2 @@
+L'objectif est simple : abattez les canards à l'écran avant qu'ils ne s'échappent. Mais attention... si vous manquez trop de cibles, le tristement célèbre chien de chasse se fera un plaisir de se moquer de vous !
+![Aperçu du jeu Duck Hunt montrant le chien rieur et deux canards abattus.](Duck_Hunt.png)

@@ -1,0 +1,1 @@
+![Aperçu du jeu Sudoku montrant une grille 9x9 partiellement remplie.](assets/sudoku.png)

@@ -1,0 +1,1 @@
+![Aperçu du jeu Wordle montrant la grille de lettres avec les cases colorées (vert, jaune et gris).](assets/wordle.png)
